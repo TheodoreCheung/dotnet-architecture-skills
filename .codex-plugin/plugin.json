@@ -1,0 +1,30 @@
+{
+  "name": "dotnet-architecture-skills",
+  "version": "1.0.0",
+  "description": "Strictly follows Microsoft .NET NuGet package separation design, automatically splits abstraction layer from implementation layer, applies only to foundational class libraries",
+  "skills": "./skills/",
+  "author": {
+    "name": "Theodore Cheung",
+    "email": "Theodore_Cheung@outlook.com"
+  },
+  "homepage": "https://github.com/TheodoreCheung/dotnet-architecture-skills",
+  "repository": "https://github.com/TheodoreCheung/dotnet-architecture-skills",
+  "license": "MIT",
+  "keywords": [
+    "dotnet",
+    "architecture",
+    "nuget",
+    "abstractions",
+    "design",
+    "best-practices"
+  ],
+  "interface": {
+    "displayName": ".NET Architecture Skills",
+    "shortDescription": "Microsoft Abstractions package separation for .NET foundational libraries",
+    "longDescription": "Enforces Microsoft's official .NET NuGet package separation pattern: split foundational class libraries into an Abstractions contract package (interfaces, abstract classes, DTOs) and an implementation package, following the same conventions as Microsoft.Extensions.* and Microsoft.AspNetCore.* packages.",
+    "developerName": "Theodore Cheung",
+    "category": "Development",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://github.com/TheodoreCheung/dotnet-architecture-skills"
+  }
+}

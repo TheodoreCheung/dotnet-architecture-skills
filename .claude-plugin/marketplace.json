@@ -1,0 +1,20 @@
+{
+  "name": "dotnet-architecture-skills-marketplace",
+  "description": "Claude Code marketplace for .NET architecture standards, featuring Microsoft Abstractions package separation conventions",
+  "owner": {
+    "name": "Theodore Cheung",
+    "email": "Theodore_Cheung@outlook.com"
+  },
+  "plugins": [
+    {
+      "name": "dotnet-architecture-skills",
+      "description": "Strictly follows Microsoft .NET NuGet package separation design, automatically splits abstraction layer from implementation layer, applies only to foundational class libraries",
+      "version": "1.0.0",
+      "source": "./",
+      "author": {
+        "name": "Theodore Cheung",
+        "email": "Theodore_Cheung@outlook.com"
+      }
+    }
+  ]
+}
